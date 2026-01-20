@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+</head>
+
+<body class="bg-gradient-to-r from-pink-300 via-purple-300 to-indigo-400 text-white">
+   <!-- NAVBAR -->
+<header class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between relative">
+
+  <div class="flex items-center gap-2 font-bold text-xl text-blue-600">
+    <img src="./asset/Frame.png" alt="logo" class="h-8">
+    RENTCARS
+  </div>
+
+  <input type="checkbox" id="menu-toggle" class="peer hidden">
+
+  <label for="menu-toggle" class="md:hidden text-2xl text-gray-700 cursor-pointer z-50 relative">
+    <i class="fa-solid fa-bars"></i>
+    <i class="fa-solid fa-xmark absolute top-0 left-0 opacity-0"></i>
+  </label>
+
+  <nav class="hidden md:flex gap-8 text-gray-600">
+    <a href="#" class="hover:text-blue-600">Become a renter</a>
+    <a href="#" class="hover:text-blue-600">Rental deals</a>
+    <a href="#" class="hover:text-blue-600">How it work</a>
+    <a href="#" class="hover:text-blue-600">Why choose us</a>
+  </nav>
+
+  <div class="hidden md:flex items-center gap-4">
+    <a href="#" class="text-gray-600">Sign in</a>
+    <button class="bg-blue-600 text-white px-4 py-2 rounded-lg">
+      Sign up
+    </button>
+  </div>
+
+  <div class="absolute top-full left-0 w-full bg-white shadow-lg z-40
+              max-h-0 overflow-hidden peer-checked:max-h-screen transition-all md:hidden">
+    <nav class="flex flex-col gap-4 p-6 text-gray-700 border-t">
+      <a href="#" class="hover:text-blue-600">Become a renter</a>
+      <a href="#" class="hover:text-blue-600">Rental deals</a>
+      <a href="#" class="hover:text-blue-600">How it work</a>
+      <a href="#" class="hover:text-blue-600">Why choose us</a>
+      <hr>
+      <a href="#" class="hover:text-blue-600">Sign in</a>
+      <button class="bg-blue-600 text-white py-2 rounded-lg w-full">
+        Sign up
+      </button>
+    </nav>
+  </div>
+
+ 
+
+</header>
+
+      <!-- HERO SECTION -->
+<section class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 items-center gap-10 mt-10">
+
+  <!-- LEFT CONTENT -->
+  <div>
+    <h1 class="text-4xl md:text-5xl font-bold leading-tight">
+      Find, book and <br />
+      rent a car <span class="text-blue-600 underline">Easily</span>
+    </h1>
+
+    <p class="text-gray-500 mt-4 max-w-md">
+      Get a car wherever and whenever you need it with your IOS and Android device.
+    </p>
+
+    <!-- STORE BUTTONS -->
+    <div class="flex gap-4 mt-6">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
+           class="h-12 cursor-pointer">
+      <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+           class="h-12 cursor-pointer">
+    </div>
+  </div>
+
+  <!-- RIGHT IMAGE -->
+  <div class="relative">
+    <img src="./asset/car 2 3.png"
+         class="w-full max-w-lg mx-auto drop-shadow-xl">
+  </div>
+
+</section>
+
+<!-- SEARCH BAR -->
+<section class="max-w-5xl mx-auto px-6 mt-14">
+  <div class="bg-white shadow-lg rounded-xl grid md:grid-cols-4 gap-4 p-6">
+
+   <div class="flex items-center gap-3">
+  <!-- ICON -->
+  <i class="fa-solid fa-location-dot text-blue-600 text-lg"></i>
+
+  <!-- TEXT -->
+  <div class="flex flex-col">
+    <label class="text-sm text-gray-500">Location</label>
+    <input
+      type="text"
+      placeholder="Search your location"
+      class="outline-none font-medium placeholder-gray-400"
+    />
+  </div>
+</div>
+
+<div class="flex items-center gap-3">
+  <i class="fa-regular fa-calendar text-blue-600 text-lg"></i>
+
+  <div class="flex flex-col">
+    <label class="text-sm text-gray-500">Pickup date</label>
+    <input
+      type="text"
+      placeholder="Tue 15 Feb, 09:00"
+      class="outline-none font-medium placeholder-gray-400"
+    />
+  </div>
+</div>
+
+<div class="flex items-center gap-3">
+  <i class="fa-regular fa-calendar text-blue-600 text-lg"></i>
+
+  <div class="flex flex-col">
+    <label class="text-sm text-gray-500">Return date</label>
+    <input
+      type="text"
+      placeholder="Thu 16 Feb, 11:00"
+      class="outline-none font-medium placeholder-gray-400"
+    />
+  </div>
+</div>
+
+    <button class="bg-blue-600 text-white rounded-lg h-12 self-end">
+      Search
+    </button>
+
+  </div>
+</section>
+
+<section class="max-w-7xl mx-auto px-6 py-20 grid md:grid-cols-2 gap-14 items-center">
+
+  <!-- LEFT IMAGE -->
+  <div class="relative">
+    <div class="absolute -z-10 w-96 h-96 bg-blue-100 rounded-full blur-3xl top-10 left-10"></div>
+    <img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2"
+         class="w-full max-w-lg mx-auto">
+  </div>
+
+  <!-- RIGHT CONTENT -->
+  <div>
+    <span class="text-sm bg-blue-100 text-blue-600 px-4 py-1 rounded-full">
+      WHY CHOOSE US
+    </span>
+
+    <h2 class="text-4xl font-bold mt-4 leading-snug">
+      We offer the best experience<br>
+      with our rental deals
+    </h2>
+
+    <!-- FEATURES -->
+    <div class="mt-8 space-y-6">
+
+      <div class="flex gap-4">
+        <div class="bg-blue-100 text-blue-600 p-3 rounded-lg">
+          💰
+        </div>
+        <div>
+          <h4 class="font-semibold">Best price guaranteed</h4>
+          <p class="text-gray-500 text-sm">
+            Find a lower price? We’ll refund you 100% of the difference.
+          </p>
+        </div>
+      </div>
+
+      <div class="flex gap-4">
+        <div class="bg-blue-100 text-blue-600 p-3 rounded-lg">
+          🚗
+        </div>
+        <div>
+          <h4 class="font-semibold">Experience driver</h4>
+          <p class="text-gray-500 text-sm">
+            Don’t have driver? Don’t worry, we have many experienced drivers.
+          </p>
+        </div>
+      </div>
+
+      <div class="flex gap-4">
+        <div class="bg-blue-100 text-blue-600 p-3 rounded-lg">
+          ⏱️
+        </div>
+        <div>
+          <h4 class="font-semibold">24 hour car delivery</h4>
+          <p class="text-gray-500 text-sm">
+            Book your car anytime and we will deliver it directly to you.
+          </p>
+        </div>
+      </div>
+
+      <div class="flex gap-4">
+        <div class="bg-blue-100 text-blue-600 p-3 rounded-lg">
+          📞
+        </div>
+        <div>
+          <h4 class="font-semibold">24/7 technical support</h4>
+          <p class="text-gray-500 text-sm">
+            Contact Rentcars support anytime when you have problem.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+<section class="max-w-7xl mx-auto px-6 pb-24">
+
+  <div class="text-center mb-12">
+    <span class="text-sm bg-blue-100 text-blue-600 px-4 py-1 rounded-full">
+      POPULAR RENTAL DEALS
+    </span>
+    <h2 class="text-3xl font-bold mt-4">
+      Most popular cars rental deals
+    </h2>
+  </div>
+
+  <!-- CAR CARDS -->
+  <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+    <!-- CARD -->
+    <div class="bg-white shadow-md rounded-xl p-5">
+      <img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2"
+           class="h-28 mx-auto mb-4">
+
+      <h4 class="font-semibold">Jaguar XE L P250</h4>
+      <p class="text-yellow-500 text-sm">⭐⭐⭐⭐☆ (4.8)</p>
+
+      <div class="text-sm text-gray-500 mt-2 space-y-1">
+        <p>👤 4 Passengers</p>
+        <p>❄️ Air Conditioning</p>
+        <p>🚪 4 Doors</p>
+      </div>
+
+      <div class="flex justify-between items-center mt-4">
+        <span class="font-bold">$1,800 <span class="text-sm text-gray-400">/day</span></span>
+        <button class="bg-blue-600 text-white px-4 py-2 rounded-lg text-sm">
+          Rent Now →
+        </button>
+      </div>
+    </div>
+
+    <!-- Duplicate card 3 more times for other cars -->
+     <div class="bg-white shadow-md rounded-xl p-5">
+      <img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2"
+           class="h-28 mx-auto mb-4">
+
+      <h4 class="font-semibold">Jaguar XE L P250</h4>
+      <p class="text-yellow-500 text-sm">⭐⭐⭐⭐☆ (4.8)</p>
+
+      <div class="text-sm text-gray-500 mt-2 space-y-1">
+        <p>👤 4 Passengers</p>
+        <p>❄️ Air Conditioning</p>
+        <p>🚪 4 Doors</p>
+      </div>
+
+      <div class="flex justify-between items-center mt-4">
+        <span class="font-bold">$1,800 <span class="text-sm text-gray-400">/day</span></span>
+        <button class="bg-blue-600 text-white px-4 py-2 rounded-lg text-sm">
+          Rent Now →
+        </button>
+      </div>
+    </div>
+    <div class="bg-white shadow-md rounded-xl p-5">
+      <img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2"
+           class="h-28 mx-auto mb-4">
+
+      <h4 class="font-semibold">Jaguar XE L P250</h4>
+      <p class="text-yellow-500 text-sm">⭐⭐⭐⭐☆ (4.8)</p>
+
+      <div class="text-sm text-gray-500 mt-2 space-y-1">
+        <p>👤 4 Passengers</p>
+        <p>❄️ Air Conditioning</p>
+        <p>🚪 4 Doors</p>
+      </div>
+
+      <div class="flex justify-between items-center mt-4">
+        <span class="font-bold">$1,800 <span class="text-sm text-gray-400">/day</span></span>
+        <button class="bg-blue-600 text-white px-4 py-2 rounded-lg text-sm">
+          Rent Now →
+        </button>
+      </div>
+    </div>
+    <div class="bg-white shadow-md rounded-xl p-5">
+      <img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2"
+           class="h-28 mx-auto mb-4">
+
+      <h4 class="font-semibold">Jaguar XE L P250</h4>
+      <p class="text-yellow-500 text-sm">⭐⭐⭐⭐ (4.8)</p>
+
+      <div class="text-sm text-gray-500 mt-2 space-y-1">
+        <p>👤 4 Passengers</p>
+        <p>❄️ Air Conditioning</p>
+        <p>🚪 4 Doors</p>
+      </div>
+
+      <div class="flex justify-between items-center mt-4">
+        <span class="font-bold">$1,800 <span class="text-sm text-gray-400">/day</span></span>
+        <button class="bg-blue-600 text-white px-4 py-2 rounded-lg text-sm">
+          Rent Now →
+        </button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="bg-gray-50 py-24 overflow-hidden">
+
+  <!-- HEADING -->
+  <div class="text-center mb-16">
+    <span class="text-sm bg-blue-100 text-blue-600 px-4 py-1 rounded-full">
+      TESTIMONIALS
+    </span>
+    <h2 class="text-3xl md:text-4xl font-bold mt-4">
+      What people say about us?
+    </h2>
+  </div>
+
+  <!-- TESTIMONIAL CARDS -->
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="flex gap-8 justify-center items-center">
+
+      <!-- CARD LEFT (PARTIAL) -->
+      <div class="hidden lg:block w-72 bg-white rounded-2xl shadow-lg p-6 opacity-40">
+        <div class="text-xl font-bold">5.0 <span class="text-sm">stars</span></div>
+        <div class="text-yellow-400 mt-1">★★★★★</div>
+        <p class="text-gray-500 text-sm mt-4">
+          Great service and very easy to use.
+        </p>
+      </div>
+
+      <!-- MAIN CARD -->
+      <div class="bg-white rounded-3xl shadow-xl p-8 max-w-3xl grid md:grid-cols-2 gap-6 items-center">
+
+        <!-- IMAGE -->
+        <img src="https://images.unsplash.com/photo-1527980965255-d3b416303d12"
+             class="rounded-2xl w-full h-64 object-cover">
+
+        <!-- CONTENT -->
+        <div>
+          <div class="text-4xl font-bold">
+            5.0 <span class="text-lg font-normal">stars</span>
+          </div>
+
+          <div class="text-yellow-400 text-lg mt-1">
+            ★★★★★
+          </div>
+
+          <p class="text-gray-600 mt-4 leading-relaxed">
+            “I feel very secure when using caretall's services.
+            Your customer care team is very enthusiastic and
+            the driver is always on time.”
+          </p>
+
+          <div class="mt-6">
+            <h4 class="font-semibold">Charlie Johnson</h4>
+            <p class="text-sm text-gray-400">From New York, US</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- CARD RIGHT (PARTIAL) -->
+      <div class="hidden lg:block w-72 bg-white rounded-2xl shadow-lg p-6 opacity-40">
+        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e"
+             class="rounded-xl h-32 w-full object-cover mb-4">
+        <p class="text-gray-500 text-sm">
+          Amazing experience, highly recommended.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="bg-gradient-to-r from-[#0b1b2b] to-[#1b2440] text-gray-300">
+
+  <div class="max-w-7xl mx-auto px-6 py-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-10">
+
+    <!-- BRAND -->
+    <div>
+      <h3 class="text-white font-bold text-xl mb-4">RENTCARS</h3>
+
+      <ul class="space-y-3 text-sm">
+        <li class="flex gap-3">
+          <span>📍</span>
+          25566 Hc 1, Glenallen,<br> Alaska, 99588, USA
+        </li>
+        <li class="flex gap-3">
+          <span>📞</span>
+          +603 4784 273 12
+        </li>
+        <li class="flex gap-3">
+          <span>✉️</span>
+          rentcars@gmail.com
+        </li>
+      </ul>
+    </div>
+
+    <!-- OUR PRODUCT -->
+    <div>
+      <h4 class="text-white font-semibold mb-4">Our Product</h4>
+      <ul class="space-y-3 text-sm">
+        <li>Career</li>
+        <li>Car</li>
+        <li>Packages</li>
+        <li>Features</li>
+        <li>Priceline</li>
+      </ul>
+    </div>
+
+    <!-- RESOURCES -->
+    <div>
+      <h4 class="text-white font-semibold mb-4">Resources</h4>
+      <ul class="space-y-3 text-sm">
+        <li>Download</li>
+        <li>Help Centre</li>
+        <li>Guides</li>
+        <li>Partner Network</li>
+        <li>Cruises</li>
+        <li>Developer</li>
+      </ul>
+    </div>
+
+    <!-- ABOUT -->
+    <div>
+      <h4 class="text-white font-semibold mb-4">About Rentcars</h4>
+      <ul class="space-y-3 text-sm">
+        <li>Why choose us</li>
+        <li>Our Story</li>
+        <li>Investor Relations</li>
+        <li>Press Center</li>
+        <li>Advertise</li>
+      </ul>
+    </div>
+
+    <!-- FOLLOW US -->
+    <div>
+      <h4 class="text-white font-semibold mb-4">Follow Us</h4>
+      <div class="flex gap-4">
+        <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-blue-600">
+          <i class="fa-brands fa-facebook-f"></i>
+        </a>
+        <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-blue-600">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-blue-600">
+          <i class="fa-brands fa-twitter"></i>
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- BOTTOM BAR -->
+  <div class="border-t border-white/10 text-center py-6 text-sm text-gray-400">
+    Copyright © 2023 Rentcars. All Rights Reserved.
+  </div>
+
+</footer>
+
+
+
+</body>
+
+</html>

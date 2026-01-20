@@ -1,0 +1,7 @@
+#menu-toggle:checked ~ label .fa-bars {
+      display: none;
+    }
+    #menu-toggle:checked ~ label .fa-xmark {
+      display: inline-block;
+      opacity: 1;
+    }
